@@ -7,6 +7,8 @@ import com.awabi2048.ccsystem.api.localization.generated.ContentGuiKeys
 
 import jp.awabi2048.cccontent.gui.ManagedMenuPresenter
 
+import jp.awabi2048.cccontent.features.npc.cooldown.*
+import net.luckperms.api.LuckPerms
 import com.awabi2048.ccsystem.CCSystem
 import com.awabi2048.ccsystem.api.gui.GuiLoreFrame
 import com.awabi2048.ccsystem.api.gui.GuiInputGesture
@@ -90,9 +92,20 @@ class NpcMenuService(
         val OAGE_BOX_REWARD_SLOTS = listOf(20, 21, 22, 23, 24, 29, 30, 31, 32, 33)
     }
 
+    private val cooldownJournal = ShrineCooldownJournal(File(plugin.dataFolder, "data/npc/cooldown_pending.yml"))
+    private val cooldowns = ShrineCooldownCoordinator(
+        LuckPermsShrineCooldownBackend { plugin.server.servicesManager.getRegistration(LuckPerms::class.java)?.provider },
+        cooldownJournal,
+        { action -> if (plugin.isEnabled) Bukkit.getScheduler().runTask(plugin, Runnable { action() }) },
+        { message -> plugin.logger.warning("[Oage Shrine Cooldown] $message") }
+    )
+
     private val configFile = File(plugin.dataFolder, CONFIG_PATH)
     private val stateFile = File(plugin.dataFolder, "data/npc/oage_shrine.yml")
     private val shopState = OageShrineShopState(File(plugin.dataFolder, "data/npc/oage_shrine_shop.yml"))
+    private val offeringRegistry = jp.awabi2048.cccontent.features.npc.offering.OfferingTemplateRegistry(
+        jp.awabi2048.cccontent.features.npc.offering.OfferingTemplateStorage(File(plugin.dataFolder, "data/npc/offerings/boxed_daiginjo.yml"))
+    )
     private var oageBoxRewards = OageBoxRewardDefinitions(emptyList(), emptyList(), emptyList())
     private var state = YamlConfiguration()
     private var oageChanProfile: PlayerProfile? = null
@@ -110,6 +123,7 @@ class NpcMenuService(
         loadOageChanProfile()
         reload()
         plugin.server.pluginManager.registerEvents(shopMenuService, plugin)
+        Bukkit.getScheduler().runTaskTimer(plugin, Runnable { cooldowns.retryPending() }, 20L, 1200L)
     }
 
     fun reload() {
@@ -117,7 +131,9 @@ class NpcMenuService(
         ensureState()
         val config = loadMenuConfig()
         oageBoxRewards = loadOageBoxRewardDefinitions(config)
-        state = YamlConfiguration.loadConfiguration(stateFile)
+        state = YamlConfiguration().also { it.load(stateFile) }
+        migrateLegacyCooldowns()
+        offeringRegistry.reload()
         shopState.reload()
         if (::shopMenuService.isInitialized) {
             shopMenuService.reload()
@@ -126,10 +142,58 @@ class NpcMenuService(
 
     fun getMenuIds(): Set<String> = setOf(MENU_ID)
 
+
+    fun applySelectedShopCatalog(preset: String, expectedHash: String): Int = shopMenuService.applySelectedCatalog(preset, expectedHash)
+
+    fun shopPreviewTargets(): Map<String, List<String>> = if (::shopMenuService.isInitialized) shopMenuService.previewTargets() else emptyMap()
+
+    fun openShopPreview(player: Player, tabId: String, seasonId: String) {
+        check(::shopMenuService.isInitialized) { "授与所は利用できません" }
+        shopMenuService.openPreview(player, tabId, seasonId)
+    }
+
+    fun setDeliveryItem(offeringId: String, item: ItemStack) {
+        require(offeringId == "boxed_daiginjo") { "未対応の奉納品IDです: $offeringId" }
+        require(item.type == Material.PLAYER_HEAD && item.amount > 0) { "完成品のヘッドをメインハンドに持ってください。" }
+        offeringRegistry.register(item)
+        plugin.logger.info("[Oage Shrine] 奉納品 $offeringId を登録しました")
+    }
+
     fun resetDelivery(): Boolean {
-        state.set("delivery.completed", null)
-        saveState()
-        return true
+        plugin.logger.warning("reset-delivery は廃止しました。奉納の制限はLuckPermsの個別期限で管理しています。")
+        return false
+    }
+
+    fun shutdown() { cooldowns.close() }
+
+    private fun migrateLegacyCooldowns() {
+        val section = state.getConfigurationSection("delivery.completed")
+        val players = section?.getKeys(false).orEmpty().filter { section!!.getBoolean(it) }
+            .map { UUID.fromString(it) }
+        if (!cooldownJournal.isLegacyImported() && players.isNotEmpty()) {
+            val backup = File(plugin.dataFolder, "data/npc/backups/oage_shrine-before-cooldowns-" + System.currentTimeMillis() + ".yml")
+            backup.parentFile.mkdirs()
+            java.nio.file.Files.copy(stateFile.toPath(), backup.toPath())
+            plugin.logger.warning("旧奉納済み記録 " + players.size + " 件を移行時点から7日間のクールタイムへ移行します。バックアップ: " + backup.path)
+        }
+        cooldownJournal.importLegacy(players, java.time.Instant.now())
+        if (section != null) { state.set("delivery.completed", null); saveState() }
+    }
+
+    private fun cooldownReady(player: Player, kind: ShrineCooldown): Boolean {
+        val status = cooldowns.status(player.uniqueId, kind)
+        if (status == ShrineCooldownCoordinator.Status.Ready) return true
+        playError(player)
+        player.sendMessage(ShrineCooldownCoordinator.description(status))
+        return false
+    }
+
+    private fun performShrineAction(player: Player, kind: ShrineCooldown, action: () -> Boolean): Boolean = try {
+        cooldowns.run(player.uniqueId, kind, action)
+    } catch (e: Exception) {
+        player.sendMessage("§c実行できませんでした: " + e.message)
+        plugin.logger.warning("[Oage Shrine] 実行を中止しました: " + e.message)
+        false
     }
 
     fun resetPartTime(): Boolean {
@@ -197,7 +261,6 @@ class NpcMenuService(
             NpcMenuView.DAILY -> when (slot) {
                 BACK_SLOT -> { playClick(player); openPreviousOr(player, NpcMenuView.MAIN) }
                 DELIVERY_SLOT -> handleDeliveryClick(player)
-                PART_TIME_SLOT -> handlePartTimeClick(player)
             }
             NpcMenuView.TALK -> if (slot == TALK_BACK_SLOT) {
                 playClick(player)
@@ -362,7 +425,7 @@ class NpcMenuService(
     private fun renderDaily(player: Player, inventory: Inventory) {
         inventory.setItem(DAILY_HEADER_SLOT, icon(player, "main.daily", Material.BAMBOO_HANGING_SIGN))
         inventory.setItem(DELIVERY_SLOT, deliveryIcon(player))
-        inventory.setItem(PART_TIME_SLOT, partTimeIcon(player))
+        inventory.setItem(PART_TIME_SLOT, comingSoonIcon())
         inventory.setItem(BACK_SLOT, backButton(player))
     }
 
@@ -492,6 +555,7 @@ class NpcMenuService(
     }
 
     private fun prepareDeadChestRecovery(player: Player, snapshot: DeadChestSnapshot): Boolean {
+        if (!cooldownReady(player, ShrineCooldown.RECOVERY)) return false
         if (!deadChestRecoveryService.isAvailable()) {
             playError(player)
             ManagedMenuPresenter.close(player)
@@ -524,32 +588,40 @@ class NpcMenuService(
     }
 
     private fun executeDeadChestRecovery(player: Player, snapshot: DeadChestSnapshot) {
-        if (!player.isOnline) return
+        if (!performShrineAction(player, ShrineCooldown.RECOVERY) { recoverDeadChestNow(player, snapshot) }) return
+        player.sendMessage(OageMessageSender.getPrefix(plugin) + "ほい！")
+        player.playSound(player.location, "minecraft:block.note_block.pling", 1.0f, 1.75f)
+        player.playSound(player.location, "minecraft:item.trident.thunder", 1.0f, 2.0f)
+        player.sendMessage("§bおあげちゃんの力で、失くしたものを呼び出しました！")
+    }
+
+    private fun recoverDeadChestNow(player: Player, snapshot: DeadChestSnapshot): Boolean {
+        if (!player.isOnline) return false
         if (!deadChestRecoveryService.isAvailable() || ContentEconomyBridge.get(plugin) == null) {
             playError(player)
             player.sendMessage("§c失具還術を行えませんでした。")
-            return
+            return false
         }
         val current = deadChestRecoveryService.getActiveChests(player).firstOrNull { sameDeadChest(it, snapshot) } ?: run {
             playError(player)
             player.sendMessage("§c回収対象のデスチェストが見つかりませんでした。")
-            return
+            return false
         }
         val balance = ContentEconomyBridge.balance(plugin, player) ?: 0.0
         if (balance < DEAD_CHEST_RECOVERY_COST || !ContentEconomyBridge.has(plugin, player, DEAD_CHEST_RECOVERY_COST)) {
             playError(player)
             player.sendMessage(insufficientAcornLine(DEAD_CHEST_RECOVERY_COST, balance))
-            return
+            return false
         }
         if (!deadChestRecoveryService.canRecoverToInventory(player, current.chest)) {
             playError(player)
             player.sendMessage("§cインベントリに空きがありません。")
-            return
+            return false
         }
         if (!ContentEconomyBridge.withdraw(plugin, player, DEAD_CHEST_RECOVERY_COST)) {
             playError(player)
             player.sendMessage("§c初穂料を納められませんでした。")
-            return
+            return false
         }
 
         val recovered = deadChestRecoveryService.recoverToInventory(player, current.chest)
@@ -558,13 +630,10 @@ class NpcMenuService(
             playError(player)
             ManagedMenuPresenter.close(player)
             player.sendMessage("§c回収に失敗したため、初穂料を返しました。")
-            return
+            return false
         }
 
-        player.sendMessage(OageMessageSender.getPrefix(plugin) + "ほい！")
-        player.playSound(player.location, "minecraft:block.note_block.pling", 1.0f, 1.75f)
-        player.playSound(player.location, "minecraft:item.trident.thunder", 1.0f, 2.0f)
-        player.sendMessage("§bおあげちゃんの力で、失くしたものを呼び出しました！")
+        return true
     }
 
     private fun sameDeadChest(left: DeadChestSnapshot, right: DeadChestSnapshot): Boolean {
@@ -612,6 +681,7 @@ class NpcMenuService(
     }
 
     private fun handleDeadChestRecoveryRequest(player: Player, currentRoute: MenuRoute) {
+        if (!cooldownReady(player, ShrineCooldown.RECOVERY)) return
         if (!deadChestRecoveryService.isAvailable()) {
             playError(player)
             player.sendMessage("§cDeadChestが利用できないため、失具還術を行えません。")
@@ -632,7 +702,7 @@ class NpcMenuService(
         val renderedLore = CCSystem.getAPI().getLoreService().render(
             GuiLoreSpec.Blocks(listOf(
                 GuiLoreBlock(list(player, "wording.dead_chest.description").map(GuiLoreLine::Text)),
-                GuiLoreBlock(listOf(GuiLoreLine.Text(text(player, "wording.dead_chest.action")))),
+                GuiLoreBlock(listOf(GuiLoreLine.Text(text(player, "wording.dead_chest.action")), GuiLoreLine.Text("§7回収成功から7日間は再利用できません"))),
                 GuiLoreBlock(listOf(if (check.executable) {
                     GuiLoreLine.Data("初穂料", formatAcorn(DEAD_CHEST_RECOVERY_COST), "§e")
                 } else {
@@ -650,6 +720,8 @@ class NpcMenuService(
     }
 
     private fun evaluateDeadChestRecovery(player: Player): DeadChestRecoveryCheck {
+        val cooldown = cooldowns.status(player.uniqueId, ShrineCooldown.RECOVERY)
+        if (cooldown != ShrineCooldownCoordinator.Status.Ready) return DeadChestRecoveryCheck(null, null, false, ShrineCooldownCoordinator.description(cooldown))
         if (!deadChestRecoveryService.isAvailable()) {
             return DeadChestRecoveryCheck(null, null, false, text(player, "wording.dead_chest.unavailable"))
         }
@@ -703,7 +775,8 @@ class NpcMenuService(
                 text(player, "wording.delivery.confirm_button"),
                 listOf(
                     GuiLoreLine.Text(text(player, "wording.delivery.confirm_offering", "offering" to (selected?.displayName ?: text(player, "wording.delivery.offering_fallback")))),
-                    GuiLoreLine.Text(text(player, "wording.delivery.confirm_reward", "reward" to DELIVERY_WORLD_POINT_REWARD))
+                    GuiLoreLine.Text(text(player, "wording.delivery.confirm_reward", "reward" to DELIVERY_WORLD_POINT_REWARD)),
+                    GuiLoreLine.Text(deliveryStatusLine(player.uniqueId))
                 )
             )
         )
@@ -725,8 +798,8 @@ class NpcMenuService(
                 GuiLoreBlock(offeringLore.map { GuiLoreLine.Text(it) }),
                 GuiLoreBlock(listOf(
                     GuiLoreLine.Text(text(player, "wording.delivery.description_1", "offering" to offeringName)),
-                    GuiLoreLine.Text(text(player, "wording.delivery.description_2")),
-                    GuiLoreLine.Warning(text(player, "wording.delivery.limit"))
+                    GuiLoreLine.Text("§7お礼として §6" + DELIVERY_WORLD_POINT_REWARD + " ワールドポイント§7を受け取れます"),
+                    GuiLoreLine.Warning("奉納成功から7日間は再利用できません")
                 )),
                 GuiLoreBlock(listOf(GuiLoreLine.Text(statusLine)))
             ))
@@ -775,10 +848,12 @@ class NpcMenuService(
 
     private fun comingSoonIcon(): ItemStack = GuiMenuItems.icon(Material.BEDROCK, "§7Coming Soon")
 
-    private fun boxedDaiginjoItem(amount: Int = 1): ItemStack = requireNotNull(CustomItemManager.createItem(BoxedDaiginjoItem.fullId, amount))
+    private fun boxedDaiginjoItem(amount: Int = 1): ItemStack =
+        (offeringRegistry.preview() ?: requireNotNull(CustomItemManager.createItem(BoxedDaiginjoItem.fullId, amount))).also { it.amount = amount }
 
     private fun handleDeliveryClick(player: Player) {
-        if (professionProvider(player.uniqueId) != Profession.BREWER || isDeliveryCompleted(player.uniqueId)) {
+        if (!cooldownReady(player, ShrineCooldown.DELIVERY)) return
+        if (professionProvider(player.uniqueId) != Profession.BREWER) {
             return
         }
 
@@ -792,14 +867,20 @@ class NpcMenuService(
     }
 
     private fun confirmDelivery(player: Player, selected: DeliveryItemMatch) {
-        if (professionProvider(player.uniqueId) != Profession.BREWER || isDeliveryCompleted(player.uniqueId)) {
+        if (!cooldownReady(player, ShrineCooldown.DELIVERY)) return
+        if (selected.revision != offeringRegistry.revision) {
+            player.sendMessage("§e奉納対象が更新されました。もう一度選び直してください。")
+            openView(player, NpcMenuView.DAILY)
+            return
+        }
+        if (professionProvider(player.uniqueId) != Profession.BREWER) {
             ManagedMenuPresenter.close(player)
             return
         }
 
         val target = player.inventory.getItem(selected.slot)
             ?.takeIf { it.amount > 0 && isDeliveryItem(it) }
-            ?.let { DeliveryItemMatch(selected.slot, legacyDisplayName(it).ifBlank { selected.displayName }) }
+            ?.let { DeliveryItemMatch(selected.slot, legacyDisplayName(it).ifBlank { selected.displayName }, offeringRegistry.revision) }
             ?: findDeliveryItem(player)
             ?: run {
                 playError(player)
@@ -808,9 +889,13 @@ class NpcMenuService(
                 return
             }
 
-        grantWorldPoint(player.uniqueId, DELIVERY_WORLD_POINT_REWARD) ?: return
-        consumeOneDeliveryItem(player, target.slot)
-        markDeliveryCompleted(player.uniqueId)
+        if (!performShrineAction(player, ShrineCooldown.DELIVERY) {
+                if (grantWorldPoint(player.uniqueId, DELIVERY_WORLD_POINT_REWARD) == null) {
+                    player.sendMessage("§cワールドポイントを付与できないため、奉納を中止しました。")
+                    false
+                }
+                else { consumeOneDeliveryItem(player, target.slot); true }
+            }) return
         ManagedMenuPresenter.close(player)
         player.playSound(player.location, Sound.ENTITY_PLAYER_LEVELUP, 0.8f, 1.5f)
         player.playSound(player.location, Sound.ENTITY_CHICKEN_AMBIENT, 0.8f, 1.5f)
@@ -821,13 +906,14 @@ class NpcMenuService(
     private fun findDeliveryItem(player: Player): DeliveryItemMatch? {
         player.inventory.storageContents.forEachIndexed { slot, item ->
             if (item != null && item.amount > 0 && isDeliveryItem(item)) {
-                return DeliveryItemMatch(slot, legacyDisplayName(item).ifBlank { "§f箱入り大吟醸" })
+                return DeliveryItemMatch(slot, legacyDisplayName(item).ifBlank { "§f箱入り大吟醸" }, offeringRegistry.revision)
             }
         }
         return null
     }
 
-    private fun isDeliveryItem(item: ItemStack): Boolean = CustomItemManager.identify(item)?.fullId == BoxedDaiginjoItem.fullId
+    private fun isDeliveryItem(item: ItemStack): Boolean = offeringRegistry.matches(item)
+        ?: (CustomItemManager.identify(item)?.fullId == BoxedDaiginjoItem.fullId)
 
     private fun consumeOneDeliveryItem(player: Player, slot: Int) {
         val item = player.inventory.getItem(slot) ?: return
@@ -1007,14 +1093,8 @@ class NpcMenuService(
 
     private fun isPartTimeOpened(playerId: UUID): Boolean = state.getBoolean("part_time.opened.$playerId", false)
 
-    private fun isDeliveryCompleted(playerId: UUID): Boolean = state.getBoolean("delivery.completed.$playerId", false)
-
-    private fun markDeliveryCompleted(playerId: UUID) {
-        state.set("delivery.completed.$playerId", true)
-        saveState()
-    }
-
-    private fun deliveryStatusLine(playerId: UUID): String = if (isDeliveryCompleted(playerId)) "§b今週は奉納済みです" else "§e今週はまだ奉納できます"
+    private fun deliveryStatusLine(playerId: UUID): String =
+        ShrineCooldownCoordinator.description(cooldowns.status(playerId, ShrineCooldown.DELIVERY))
 
     private fun saveState() {
         stateFile.parentFile?.mkdirs()
@@ -1167,7 +1247,7 @@ class NpcMenuService(
         data class Acorn(val amount: Int) : OageBoxReward()
         data class WorldPoint(val amount: Int) : OageBoxReward()
     }
-    private data class DeliveryItemMatch(val slot: Int, val displayName: String)
+    private data class DeliveryItemMatch(val slot: Int, val displayName: String, val revision: String)
     private data class DeadChestRecoveryCheck(
         val snapshot: DeadChestSnapshot?,
         val balance: Double?,

@@ -41,6 +41,13 @@ object HeadDatabaseBridge {
         getItemHeadMethod = null
     }
 
+    fun exportApi(plugin: JavaPlugin): Any {
+        check(!isBypassEnabled(plugin)) { "HDBバイパス中は実データを書き出せません" }
+        check(plugin.server.pluginManager.getPlugin("HeadDatabase")?.isEnabled == true) { "HeadDatabaseが有効ではありません" }
+        ensureInitialized(plugin)
+        return checkNotNull(apiInstance) { "HeadDatabase APIを利用できません" }
+    }
+
     private fun ensureInitialized(plugin: JavaPlugin) {
         if (initialized) return
         initialized = true

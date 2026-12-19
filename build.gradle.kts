@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "jp.awabi2048"
-version = "26.1022.1"
+version = "26.1217.1"
 
 repositories {
     mavenLocal()
@@ -41,9 +41,9 @@ sourceSets {
 val providedDeps = listOf(
     "io.papermc.paper:paper-api:26.2.build.129-stable",
     "org.jetbrains.kotlin:kotlin-stdlib:2.3.20",
-    "com.awabi2048:CC-System:26.926.1",
+    "com.awabi2048:CC-System:26.1203.1-clock.2",
     "awabi2048:my-world-manager:26.814.10",
-    "me.crylonz.deadchest:dead-chest:4.30.0",
+    "me.crylonz.deadchest:dead-chest:4.31.1",
     "net.milkbowl.vault:VaultAPI:1.7.3-b131",
     "net.luckperms:api:5.4",
     "com.github.ucchyocean:LunaChat:3.0.16",

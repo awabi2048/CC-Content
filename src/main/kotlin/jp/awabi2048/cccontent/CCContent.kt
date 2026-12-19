@@ -187,6 +187,7 @@ class CCContent : JavaPlugin(), Listener {
     private var arenaMissionService: ArenaMissionService? = null
     private var arenaSessionInfoMenu: ArenaSessionInfoMenu? = null
     private var arenaEnchantPedestalMenu: ArenaEnchantPedestalMenu? = null
+    private var headSelectionMenu: jp.awabi2048.cccontent.features.npc.selection.ShrineCandidateMenu? = null
     private var arenaTokenExchangeMenu: ArenaTokenExchangeMenu? = null
     private lateinit var sharedMobService: MobService
     private var breweryFeature: BreweryFeature? = null
@@ -464,6 +465,13 @@ class CCContent : JavaPlugin(), Listener {
                 }
             }
         )
+        val candidateMenu = jp.awabi2048.cccontent.features.npc.selection.ShrineCandidateMenu(this)
+        headSelectionMenu = candidateMenu
+        server.pluginManager.registerEvents(candidateMenu, this)
+        val selectionApply = jp.awabi2048.cccontent.features.npc.selection.HeadSelectionApplyController(this, candidateMenu) { preset, hash ->
+            check(::npcMenuService.isInitialized) { "NPC機能が利用できません" }
+            npcMenuService.applySelectedShopCatalog(preset, hash)
+        }
         val ccCommand = CCCommand(
             displayParticleCommand = DisplayParticleCommand(this),
             structureCommand = structureCommand,
@@ -524,6 +532,20 @@ class CCContent : JavaPlugin(), Listener {
                     }
                 }
             },
+            onSetDeliveryItem = { menuId, offeringId, player ->
+                check(::npcMenuService.isInitialized && menuId == "oage_shrine") { "指定されたNPCメニューは利用できません" }
+                npcMenuService.setDeliveryItem(offeringId, player.inventory.itemInMainHand)
+            },
+            onShopPreview = { menuId, tabId, seasonId, player ->
+                check(::npcMenuService.isInitialized && menuId == "oage_shrine") { "指定されたNPCメニューは利用できません" }
+                npcMenuService.openShopPreview(player, tabId, seasonId)
+            },
+            onApplySelectedHeads = selectionApply::prepare,
+            onConfirmSelectedHeads = selectionApply::confirm,
+            onCancelSelectedHeads = selectionApply::cancel,
+            onPreviewCandidates = { player, month -> candidateMenu.open(player, month) },
+            onExportHeads = { sender, category, count -> jp.awabi2048.cccontent.items.misc.HeadDatabaseExport.execute(this, sender, category, count) },
+            shopPreviewTargets = { if (::npcMenuService.isInitialized) npcMenuService.shopPreviewTargets() else emptyMap() },
             contentStatusProvider = { contentOperationalStatuses() },
             onSetContentEnabled = { featureId, enabled ->
                 val previous = isContentEnabled(featureId)
@@ -615,6 +637,9 @@ class CCContent : JavaPlugin(), Listener {
         cleanup("minigame") { minigameRuntime?.shutdown() }
         minigameRuntime = null
         cleanup("arena token exchange") { arenaTokenExchangeMenu?.shutdown() }
+        cleanup("shrine cooldowns") { if (::npcMenuService.isInitialized) npcMenuService.shutdown() }
+        cleanup("head selection menu") { headSelectionMenu?.shutdown() }
+        headSelectionMenu = null
         cleanup("listeners") { HandlerList.unregisterAll(this as org.bukkit.plugin.Plugin) }
         cleanup("scheduler") { server.scheduler.cancelTasks(this) }
 
@@ -1181,15 +1206,20 @@ class CCContent : JavaPlugin(), Listener {
     private fun temporaryBrewerProfessionByLuckPerms(playerId: java.util.UUID): Profession? {
         // 一時措置: Rank側の職業判定が安定するまで、奉納品の日課だけ LuckPerms の brewer グループで醸造家判定を代替する。
         val luckPerms = server.servicesManager.getRegistration(LuckPerms::class.java)?.provider ?: return null
-        val user = luckPerms.userManager.getUser(playerId) ?: luckPerms.userManager.loadUser(playerId).getNow(null) ?: return null
-        return if (user.primaryGroup.equals("brewer", ignoreCase = true)) Profession.BREWER else null
+        val player = server.getPlayer(playerId) ?: return null
+        val adapter = luckPerms.getPlayerAdapter(Player::class.java)
+        return if (jp.awabi2048.cccontent.features.npc.menu.BrewerEligibility.isEligible(
+                adapter.getUser(player), adapter.getQueryOptions(player)
+            )) Profession.BREWER else null
     }
 
     /**
      * config 配下の設定を再読込
      */
-    private fun reloadConfigFiles() {
+    private fun reloadConfigFiles(): List<String> {
         restartPluginLifecycle("config reload")
+        val shopFile = File(dataFolder, jp.awabi2048.cccontent.features.npc.shop.OageShrineShopConfig.CONFIG_PATH)
+        return jp.awabi2048.cccontent.features.npc.shop.OageShrineShopConfig.inspect(shopFile.toPath()).warnings
     }
 
     private fun verifyGuiRuntimeContract(): Boolean {
@@ -1237,10 +1267,18 @@ class CCContent : JavaPlugin(), Listener {
     }
 
     /**
-     * 全 feature を停止してから設定を検証し、同じ起動経路で再初期化する。
+     * 編集された設定を事前検証し、成功した場合だけ全 feature を再初期化する。
      * 個別 feature の reload は状態・イベント・コマンドの取り残しを作るため使用しない。
      */
     private fun restartPluginLifecycle(reason: String) {
+        // Validate before stopping listeners/services. Invalid edits must not destroy the live shop.
+        val shopFile = File(dataFolder, jp.awabi2048.cccontent.features.npc.shop.OageShrineShopConfig.CONFIG_PATH)
+        val shopErrors = if (shopFile.exists()) jp.awabi2048.cccontent.features.npc.shop.OageShrineShopConfig.inspect(shopFile.toPath()).errors else emptyList()
+        val errors = shopErrors + ResourceConfigurationValidator.validateConfigDirectory(File(dataFolder, "config").toPath())
+        if (errors.isNotEmpty()) {
+            errors.forEach(logger::warning)
+            throw IllegalStateException("設定検証に失敗しました。変更前の設定を継続します。\n" + errors.distinct().joinToString("\n"))
+        }
         ArenaI18n.clearCache()
         stopPlugin()
         synchronizeConfigurationResources()
