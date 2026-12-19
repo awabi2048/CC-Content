@@ -23,7 +23,7 @@ class DeadChestRecoveryService(private val plugin: JavaPlugin) {
             val chests = apiChests.ifEmpty {
                 DeadChestLoader.getChestDataCache().chestData.filter { it.playerUUID == player.uniqueId }
             }
-            chests.mapIndexed { index, chest ->
+            chests.filter { DeadChestRecoveryRules.canRecover(player.uniqueId, it) }.mapIndexed { index, chest ->
                 DeadChestSnapshot(index, chest, identity(chest), describe(chest))
             }
         }.onFailure {
@@ -91,16 +91,18 @@ class DeadChestRecoveryService(private val plugin: JavaPlugin) {
     }
 
     fun recoverToInventory(player: Player, chest: ChestData): Boolean {
-        if (!isAvailable() || !player.isOnline) return false
+        if (!isAvailable() || !player.isOnline || !DeadChestRecoveryRules.canRecover(player.uniqueId, chest)) return false
         return runCatching {
             if (!canRecoverToInventory(player, chest)) return false
             val contents = chest.inventory.filterNotNull().map { it.clone() }.toTypedArray()
+            val storedXp = chest.xpStored.coerceAtLeast(0)
             if (!DeadChestAPI.removeChest(chest)) return false
             val leftovers = player.inventory.addItem(*contents)
             leftovers.values.forEach { player.world.dropItemNaturally(player.location, it) }
             if (leftovers.isNotEmpty()) {
                 plugin.logger.warning("[OageShrine] DeadChest recovery overflowed after capacity check: player=${player.uniqueId}")
             }
+            if (storedXp > 0) player.giveExp(storedXp)
             true
         }
             .onFailure { plugin.logger.warning("[OageShrine] DeadChest recovery failed: ${it.message}") }
@@ -156,6 +158,12 @@ class DeadChestRecoveryService(private val plugin: JavaPlugin) {
         if (date == null) return "unknown"
         return SimpleDateFormat("yyyy/MM/dd HH:mm", Locale.JAPAN).format(date)
     }
+}
+
+object DeadChestRecoveryRules {
+    /** Ask DeadChest itself about private/public phase expiration and infinite chests. */
+    fun canRecover(owner: UUID, chest: ChestData, now: Date = Date()): Boolean =
+        chest.playerUUID == owner && chest.chestDate != null && !DeadChestManager.hasChestExpired(chest, now)
 }
 
 data class DeadChestSnapshot(

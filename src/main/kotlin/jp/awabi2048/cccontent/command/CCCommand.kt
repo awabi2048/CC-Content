@@ -33,7 +33,7 @@ data class ContentFeatureStatus(
 class CCCommand(
     private val displayParticleCommand: DisplayParticleCommand,
     private val structureCommand: StructureCommand? = null,
-    private val onReload: (() -> Unit)? = null,
+    private val onReload: (() -> List<String>)? = null,
     private val onRestart: (() -> Unit)? = null,
     private val onClearBlockPlacementData: (() -> Unit)? = null,
     private val placementRecordingEnabledProvider: (() -> Boolean)? = null,
@@ -48,7 +48,15 @@ class CCCommand(
     private val onNpcMenuMaintenance: ((String, String) -> Boolean)? = null,
     private val contentStatusProvider: (() -> Map<String, ContentFeatureStatus>)? = null,
     private val onSetContentEnabled: ((String, Boolean) -> Unit)? = null,
-    private val rankCommandProvider: (() -> RankCommand?)? = null
+    private val rankCommandProvider: (() -> RankCommand?)? = null,
+    private val onSetDeliveryItem: ((String, String, Player) -> Unit)? = null,
+    private val onShopPreview: ((String, String, String, Player) -> Unit)? = null,
+    private val shopPreviewTargets: (() -> Map<String, List<String>>)? = null,
+    private val onExportHeads: ((CommandSender, String, Int) -> Unit)? = null,
+    private val onPreviewCandidates: ((Player, Int) -> Unit)? = null,
+    private val onApplySelectedHeads: ((CommandSender) -> Unit)? = null,
+    private val onConfirmSelectedHeads: ((CommandSender, String) -> Unit)? = null,
+    private val onCancelSelectedHeads: ((CommandSender) -> Unit)? = null,
 ) : CommandExecutor, TabCompleter {
     
     override fun onCommand(
@@ -437,6 +445,85 @@ class CCCommand(
     }
 
     private fun handleNpcMenu(sender: CommandSender, args: Array<String>): Boolean {
+        if (args.getOrNull(2)?.equals("apply-selected-heads", ignoreCase = true) == true) {
+            if (!hasAdminPermission(sender)) { sender.sendMessage("§c権限がありません"); return true }
+            val action = args.getOrNull(3)?.lowercase()
+            val valid = args[1] == "oage_shrine" && when(action) {
+                null -> args.size == 3
+                "cancel" -> args.size == 4
+                "confirm" -> args.size == 5 && args[4].matches(Regex("[a-f0-9]{12}"))
+                else -> false
+            }
+            if (!valid) { sender.sendMessage("§c使用法: /ccc npc-menu oage_shrine apply-selected-heads [confirm <確認番号>|cancel]"); return true }
+            runCatching {
+                when(action) {
+                    "confirm" -> checkNotNull(onConfirmSelectedHeads) { "適用機能が利用できません" }.invoke(sender, args[4])
+                    "cancel" -> checkNotNull(onCancelSelectedHeads) { "適用機能が利用できません" }.invoke(sender)
+                    else -> checkNotNull(onApplySelectedHeads) { "適用機能が利用できません" }.invoke(sender)
+                }
+            }.onFailure { sender.sendMessage("§c選定データ適用失敗: ${it.message}") }
+            return true
+        }
+        if (args.getOrNull(2)?.equals("preview-candidates", ignoreCase = true) == true) {
+            if (!hasAdminPermission(sender)) { sender.sendMessage("§c権限がありません"); return true }
+            if (args.size != 4 || args[1] != "oage_shrine") {
+                sender.sendMessage("§c使用法: /ccc npc-menu oage_shrine preview-candidates <1〜12月>"); return true
+            }
+            val player = sender as? Player ?: run { sender.sendMessage("§cプレイヤーから実行してください"); return true }
+            runCatching {
+                val month = args[3].toIntOrNull() ?: error("月は1〜12で指定してください")
+                require(month in 1..12) { "月は1〜12で指定してください" }
+                checkNotNull(onPreviewCandidates) { "候補確認機能が利用できません" }.invoke(player, month)
+            }.onFailure { sender.sendMessage("§c候補確認を開けません: ${it.message}") }
+            return true
+        }
+        if (args.getOrNull(2)?.equals("export-heads", ignoreCase = true) == true) {
+            if (!hasAdminPermission(sender)) { sender.sendMessage("§c権限がありません"); return true }
+            if (args.size !in 4..5 || args[1] != "oage_shrine") {
+                sender.sendMessage("§c使用法: /ccc npc-menu oage_shrine export-heads <category> [1〜20件・省略時カテゴリ全件]")
+                return true
+            }
+            runCatching {
+                val count = if (args.size == 5) args[4].toIntOrNull() ?: error("件数は整数で指定してください") else 0
+                require(args.size == 4 || count in 1..20) { "件数は1〜20で指定してください" }
+                checkNotNull(onExportHeads) { "書き出し機能が利用できません" }.invoke(sender, args[3], count)
+            }.onFailure { sender.sendMessage("§c${it.message}") }
+            return true
+        }
+        if (args.getOrNull(2)?.equals("preview", ignoreCase = true) == true) {
+            if (!hasAdminPermission(sender)) { sender.sendMessage("§c権限がありません"); return true }
+            if (args.size != 5) {
+                sender.sendMessage("§c使用法: /ccc npc-menu oage_shrine preview <tab_id> <season_id>")
+                return true
+            }
+            val player = sender as? Player ?: run { sender.sendMessage("§cプレビューはプレイヤーから実行してください"); return true }
+            try {
+                checkNotNull(onShopPreview) { "プレビュー機能が利用できません" }.invoke(args[1], args[3], args[4], player)
+            } catch (error: Exception) { sender.sendMessage("§cプレビューを開けません: ${error.message}") }
+            return true
+        }
+        if (args.getOrNull(2)?.equals("set-delivery-item", ignoreCase = true) == true) {
+            if (!hasAdminPermission(sender)) {
+                sender.sendMessage("§c権限がありません")
+                return true
+            }
+            if (args.size != 4) {
+                sender.sendMessage("§c使用法: /ccc npc-menu oage_shrine set-delivery-item boxed_daiginjo")
+                return true
+            }
+            val player = sender as? Player ?: run {
+                sender.sendMessage("§c完成品のヘッドを持ったプレイヤーから実行してください。")
+                return true
+            }
+            try {
+                checkNotNull(onSetDeliveryItem) { "奉納品の登録機能が利用できません" }.invoke(args[1], args[3], player)
+                sender.sendMessage("§a奉納品 ${args[3]} を登録しました。持っているアイテムは消費しません。")
+            } catch (error: Exception) {
+                sender.sendMessage("§c奉納品を登録できませんでした: ${error.message}")
+                Bukkit.getLogger().warning("[CC-Content] 奉納品の登録失敗: ${error.message}")
+            }
+            return true
+        }
         if (!sender.hasPermission("cc-content.npc.menu.open")) {
             sender.sendMessage("§c権限がありません")
             return true
@@ -454,7 +541,11 @@ class CCCommand(
 
         val menuId = args[1]
         val maintenanceAction = args.getOrNull(2)?.lowercase()
-        if (maintenanceAction == "reset-delivery" || maintenanceAction == "reset-part-time" || maintenanceAction == "reset-shop-daily" || maintenanceAction == "reset-shop-weekly") {
+        if (maintenanceAction == "reset-delivery") {
+            sender.sendMessage("§e奉納は利用成功から7日間の個別クールタイムへ変更しました。reset-delivery は廃止済みです。cronから削除してください。")
+            return true
+        }
+        if (maintenanceAction == "reset-part-time" || maintenanceAction == "reset-shop-daily" || maintenanceAction == "reset-shop-weekly") {
             if (onNpcMenuMaintenance == null || !onNpcMenuMaintenance.invoke(menuId, maintenanceAction)) {
                 sender.sendMessage("§cNPCメニューのリセットに失敗しました: $maintenanceAction")
                 return true
@@ -565,11 +656,12 @@ class CCCommand(
 
         try {
             sender.sendMessage("§6config を再読込中...")
-            onReload.invoke()
+            val warnings = onReload.invoke()
             sender.sendMessage("§aconfig を再読込しました")
+            warnings.forEach { sender.sendMessage("§e[設定警告] $it") }
             return true
         } catch (e: Exception) {
-            sender.sendMessage("§c再読込中にエラーが発生しました: ${e.message}")
+            e.message.orEmpty().lineSequence().forEach { sender.sendMessage("§c$it") }
             e.printStackTrace()
             return false
         }
@@ -630,6 +722,15 @@ class CCCommand(
 
               §f/ccc npc-menu <menu_id> [player]
               §7  - NPCメニューを開きます
+
+              §f/ccc npc-menu oage_shrine set-delivery-item boxed_daiginjo
+              §7  - メインハンドの完成品ヘッドを奉納品として登録します（管理者用）
+
+              §f/ccc npc-menu oage_shrine apply-selected-heads [confirm <確認番号>|cancel] （変更確認後に適用）
+              §f/ccc npc-menu oage_shrine preview-candidates <month> （ヘッド選定）
+              §f/ccc npc-menu oage_shrine export-heads <category> [count]
+              §f/ccc npc-menu oage_shrine preview <tab_id> <season_id>
+              §7  - 季節の商品を時計変更なしで閲覧します（管理者用・交換不可）
                
                §f/arenaa §7- アリーナ管理コマンド
                §f/sukima_dungeon §7- スキマダンジョンコマンド
@@ -731,7 +832,18 @@ class CCCommand(
                    if (!sender.hasPermission("cc-content.npc.menu.open") && !hasAdminPermission(sender)) return emptyList()
                    when (args.size) {
                        2 -> npcMenuIdsProvider?.invoke().orEmpty().sorted().filter { it.startsWith(args[1], ignoreCase = true) }
-                       3 -> (listOf("reset-delivery", "reset-part-time", "reset-shop-daily", "reset-shop-weekly") + Bukkit.getOnlinePlayers().map { it.name }).filter { it.startsWith(args[2], ignoreCase = true) }
+                       3 -> (listOf("reset-part-time", "reset-shop-daily", "reset-shop-weekly") + (if (hasAdminPermission(sender) && args[1] == "oage_shrine") listOf("set-delivery-item", "preview", "export-heads", "preview-candidates", "apply-selected-heads") else emptyList()) + Bukkit.getOnlinePlayers().map { it.name }).filter { it.startsWith(args[2], ignoreCase = true) }
+                       4 -> if (hasAdminPermission(sender) && args[1] == "oage_shrine") {
+                           when (args[2].lowercase()) {
+                               "apply-selected-heads" -> listOf("confirm", "cancel").filter { it.startsWith(args[3], ignoreCase = true) }
+                               "set-delivery-item" -> listOf("boxed_daiginjo").filter { it.startsWith(args[3], ignoreCase = true) }
+                               "preview-candidates" -> (1..12).map { it.toString() }.filter { it.startsWith(args[3]) }
+                               "export-heads" -> jp.awabi2048.cccontent.items.misc.HeadDatabaseExport.categories.filter { it.startsWith(args[3], ignoreCase = true) }
+                               "preview" -> shopPreviewTargets?.invoke().orEmpty().keys.filter { it.startsWith(args[3], ignoreCase = true) }
+                               else -> emptyList()
+                           }
+                       } else emptyList()
+                       5 -> if (hasAdminPermission(sender) && args[1] == "oage_shrine" && args[2].equals("preview", ignoreCase = true)) shopPreviewTargets?.invoke().orEmpty()[args[3]].orEmpty().filter { it.startsWith(args[4], ignoreCase = true) } else emptyList()
                        else -> emptyList()
                    }
                }

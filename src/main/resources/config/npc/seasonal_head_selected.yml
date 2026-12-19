@@ -1,0 +1,5564 @@
+config_version: 1
+tabs:
+  seasonal_head:
+    display_name: "季節のヘッド"
+    purchase_limit_daily: 1
+    daily_rotation: true
+    seasons:
+      month_01:
+        display_name: '1 月'
+        months: [1]
+        items:
+          hdb_46886:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=46886
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51159:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51159
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_113720:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=113720
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_978:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=978
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11908:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11908
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11909:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11909
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11910:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11910
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11911:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11911
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11923:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11923
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11925:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11925
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11927:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11927
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_12034:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=12034
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_13473:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=13473
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_30879:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=30879
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_39209:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=39209
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_112407:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=112407
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4205:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4205
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11920:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11920
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11921:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11921
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11922:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11922
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_90820:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=90820
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_110847:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=110847
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_27:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=27
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_30:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=30
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_70:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=70
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_71:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=71
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_388:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=388
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4189:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4189
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4326:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4326
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_5217:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=5217
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_12130:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=12130
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_14603:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=14603
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_23661:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=23661
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25279:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25279
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_26642:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=26642
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29904:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29904
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_33207:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=33207
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_34801:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=34801
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_34804:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=34804
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51049:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51049
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51398:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51398
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60307:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60307
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_67946:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=67946
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_81907:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=81907
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92103:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92103
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_114759:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=114759
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_127812:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=127812
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_84:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=84
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1742:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1742
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_32692:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=32692
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_435:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=435
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11924:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11924
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11926:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11926
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11928:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11928
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92102:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92102
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92104:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92104
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92105:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92105
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92106:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92106
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_43382:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=43382
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_36289:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=36289
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_02:
+        display_name: '2 月'
+        months: [2]
+        items:
+          hdb_11912:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11912
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11913:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11913
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11914:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11914
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11915:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11915
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11916:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11916
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11917:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11917
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4205:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4205
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11920:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11920
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11921:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11921
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11922:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11922
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_90820:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=90820
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_110847:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=110847
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_27:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=27
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_30:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=30
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_70:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=70
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_71:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=71
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_388:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=388
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4189:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4189
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4326:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4326
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_5217:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=5217
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_12130:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=12130
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_14603:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=14603
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_23661:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=23661
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25279:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25279
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_26642:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=26642
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29904:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29904
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_33207:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=33207
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_34801:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=34801
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_34804:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=34804
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51049:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51049
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51398:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51398
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60307:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60307
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_67946:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=67946
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_81907:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=81907
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92103:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92103
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_114759:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=114759
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_127812:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=127812
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_28262:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=28262
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_37514:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=37514
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56413:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56413
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56418:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56418
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56421:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56421
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56425:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56425
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61026:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61026
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61038:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61038
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61046:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61046
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61055:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61055
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_84:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=84
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1742:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1742
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_32692:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=32692
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_435:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=435
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_31873:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=31873
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_32407:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=32407
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_39314:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=39314
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44786:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44786
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_124594:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=124594
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56423:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56423
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56416:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56416
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92102:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92102
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92104:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92104
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92105:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92105
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_92106:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=92106
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56414:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56414
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56415:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56415
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56417:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56417
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56419:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56419
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56420:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56420
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56422:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56422
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56424:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56424
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56426:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56426
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56427:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56427
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56428:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56428
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56429:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56429
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61027:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61027
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61028:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61028
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61029:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61029
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61030:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61030
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61031:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61031
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61032:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61032
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61033:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61033
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61034:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61034
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61035:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61035
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61036:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61036
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61037:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61037
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61039:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61039
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61040:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61040
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61041:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61041
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61042:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61042
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61043:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61043
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61044:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61044
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61045:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61045
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61047:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61047
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61048:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61048
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61049:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61049
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61050:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61050
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61051:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61051
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61052:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61052
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61053:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61053
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61054:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61054
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_03:
+        display_name: '3 月'
+        months: [3]
+        items:
+          hdb_978:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=978
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11912:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11912
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11913:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11913
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11914:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11914
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11915:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11915
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11916:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11916
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11917:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11917
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_30879:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=30879
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_31873:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=31873
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_32407:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=32407
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_39314:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=39314
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44786:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44786
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_124594:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=124594
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_260:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=260
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_261:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=261
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_265:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=265
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_266:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=266
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_267:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=267
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_795:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=795
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2005:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2005
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2007:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2007
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2048:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2048
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2122:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2122
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2381:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2381
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2543:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2543
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6867:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6867
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11454:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11454
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18145:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18145
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29910:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29910
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44574:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44574
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107403:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107403
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107404:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107404
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107407:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107407
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107410:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107410
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_118231:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=118231
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4263:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4263
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51078:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51078
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1624:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1624
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4203:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4203
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11930:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11930
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_23327:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=23327
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47420:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47420
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49015:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49015
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49016:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49016
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_61315:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=61315
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_65391:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=65391
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_65398:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=65398
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_65414:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=65414
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_69053:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=69053
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_71390:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=71390
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_79924:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=79924
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128122:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128122
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128123:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128123
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128124:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128124
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128176:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128176
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49827:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49827
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11453:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11453
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11452:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11452
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11451:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11451
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11450:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11450
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11449:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11449
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11448:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11448
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44575:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44575
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44576:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44576
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44577:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44577
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107405:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107405
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107406:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107406
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107408:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107408
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107409:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107409
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107411:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107411
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60623:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60623
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_67562:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=67562
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_127283:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=127283
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25457:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25457
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51413:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51413
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51414:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51414
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_117942:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=117942
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_15448:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=15448
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_48592:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=48592
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29426:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29426
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29427:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29427
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29428:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29428
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29430:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29430
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29431:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29431
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_04:
+        display_name: '4 月'
+        months: [4]
+        items:
+          hdb_260:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=260
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_261:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=261
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_265:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=265
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_266:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=266
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_267:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=267
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_795:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=795
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2005:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2005
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2007:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2007
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2048:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2048
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2122:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2122
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2381:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2381
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2543:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2543
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6867:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6867
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11454:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11454
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18145:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18145
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29910:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29910
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44574:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44574
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107403:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107403
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107404:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107404
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107407:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107407
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107410:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107410
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_118231:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=118231
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_436:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=436
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6927:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6927
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_15445:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=15445
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51086:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51086
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107371:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107371
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_123722:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=123722
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60158:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60158
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_99518:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=99518
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_50934:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=50934
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_99962:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=99962
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11453:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11453
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11452:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11452
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11451:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11451
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11450:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11450
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11449:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11449
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11448:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11448
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44575:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44575
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44576:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44576
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44577:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44577
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107405:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107405
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107406:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107406
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107408:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107408
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107409:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107409
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_107411:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=107411
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_15448:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=15448
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_48592:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=48592
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59389:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59389
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_118208:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=118208
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_126801:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=126801
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29426:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29426
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29427:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29427
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29428:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29428
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29430:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29430
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_29431:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29431
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_05:
+        display_name: '5 月'
+        months: [5]
+        items:
+          hdb_60158:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60158
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_99518:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=99518
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_62074:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=62074
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_114487:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=114487
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_12:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=12
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_13:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=13
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_14:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=14
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1943:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1943
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2209:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2209
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2210:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2210
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2211:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2211
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2212:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2212
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2213:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2213
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2214:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2214
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2215:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2215
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2216:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2216
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2217:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2217
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2218:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2218
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2935:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2935
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11455:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11455
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11456:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11456
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11457:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11457
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11458:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11458
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11459:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11459
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11460:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11460
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11461:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11461
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25089:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25089
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25276:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25276
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_28261:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=28261
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_62087:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=62087
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_63167:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=63167
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_63168:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=63168
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_63169:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=63169
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_68631:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=68631
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_06:
+        display_name: '6 月'
+        months: [6]
+        items:
+          hdb_29910:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29910
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25089:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25089
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_279:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=279
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6303:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6303
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_13904:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=13904
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_40259:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=40259
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_67842:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=67842
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85041:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85041
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85042:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85042
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85043:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85043
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85044:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85044
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85045:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85045
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85046:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85046
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85047:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85047
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85048:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85048
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85049:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85049
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85050:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85050
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85051:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85051
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85052:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85052
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85053:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85053
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85054:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85054
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85055:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85055
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85056:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85056
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85057:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85057
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85058:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85058
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85059:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85059
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85060:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85060
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85061:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85061
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85062:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85062
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85063:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85063
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85064:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85064
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85065:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85065
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85066:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85066
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85067:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85067
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85068:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85068
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85069:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85069
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85070:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85070
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_85071:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=85071
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_256:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=256
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1986:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1986
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_16212:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=16212
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_16213:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=16213
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_16214:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=16214
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_16215:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=16215
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_114398:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=114398
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4312:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4312
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4341:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4341
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38646:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38646
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38647:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38647
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38648:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38648
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38649:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38649
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38650:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38650
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38651:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38651
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38652:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38652
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38653:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38653
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38654:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38654
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38655:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38655
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38656:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38656
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38657:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38657
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38658:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38658
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38659:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38659
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38660:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38660
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25192:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25192
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_48752:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=48752
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_58618:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=58618
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_58620:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=58620
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59090:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59090
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59205:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59205
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59207:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59207
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_63138:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=63138
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_117447:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=117447
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_129707:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=129707
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_113759:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=113759
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_16211:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=16211
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_16210:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=16210
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8455:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8455
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18250:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18250
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18251:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18251
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18252:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18252
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18253:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18253
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18254:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18254
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18255:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18255
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18256:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18256
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18257:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18257
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_18258:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=18258
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_21883:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=21883
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_71784:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=71784
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2945:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2945
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_117320:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=117320
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8456:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8456
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_07:
+        display_name: '7 月'
+        months: [7]
+        items:
+          hdb_29910:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=29910
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25089:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25089
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_279:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=279
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_256:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=256
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25192:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25192
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_48752:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=48752
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_58618:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=58618
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_58620:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=58620
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59090:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59090
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59205:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59205
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59207:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59207
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_63138:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=63138
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_117447:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=117447
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_129707:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=129707
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56423:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56423
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_124389:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=124389
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_463:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=463
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6758:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6758
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6889:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6889
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_7127:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=7127
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_7135:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=7135
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_7411:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=7411
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59663:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59663
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59664:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59664
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59665:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59665
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59666:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59666
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59667:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59667
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59668:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59668
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59669:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59669
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59670:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59670
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59671:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59671
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59672:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59672
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59673:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59673
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59674:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59674
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59675:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59675
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59676:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59676
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59677:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59677
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59678:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59678
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59679:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59679
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59680:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59680
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_62543:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=62543
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_125818:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=125818
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8266:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8266
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8267:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8267
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8268:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8268
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8269:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8269
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8270:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8270
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8271:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8271
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8690:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8690
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8691:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8691
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_33822:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=33822
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_56416:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=56416
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_119078:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=119078
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_46452:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=46452
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_93778:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=93778
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_86414:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=86414
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_113759:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=113759
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59662:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59662
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59661:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59661
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59660:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59660
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59659:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59659
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59658:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59658
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8265:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8265
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8264:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8264
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8263:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8263
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8262:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8262
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8261:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8261
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8260:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8260
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8272:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8272
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_8273:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=8273
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_71784:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=71784
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2945:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2945
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_117320:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=117320
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_44:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=44
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4022:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4022
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_08:
+        display_name: '8 月'
+        months: [8]
+        items:
+          hdb_128122:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128122
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128123:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128123
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128124:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128124
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49827:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49827
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_445:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=445
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_450:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=450
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_12838:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=12838
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_33208:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=33208
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_33209:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=33209
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_31415:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=31415
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_50928:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=50928
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_51338:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=51338
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60841:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60841
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60843:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60843
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_106339:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=106339
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_220:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=220
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_998:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=998
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_4104:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=4104
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6326:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6326
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_21884:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=21884
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_35972:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=35972
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66429:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66429
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66430:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66430
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66431:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66431
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66432:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66432
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66433:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66433
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66434:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66434
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66435:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66435
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66436:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66436
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66437:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66437
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66438:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66438
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66439:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66439
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66440:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66440
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66441:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66441
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66442:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66442
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66443:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66443
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66444:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66444
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66445:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66445
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66446:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66446
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66447:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66447
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66497:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66497
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66498:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66498
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66499:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66499
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66500:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66500
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66501:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66501
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66502:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66502
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66503:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66503
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66504:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66504
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66505:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66505
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66787:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66787
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_78805:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=78805
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66448:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66448
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66449:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66449
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66450:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66450
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66451:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66451
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66452:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66452
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66453:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66453
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66454:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66454
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66455:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66455
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66456:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66456
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66457:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66457
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66458:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66458
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66459:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66459
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66460:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66460
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66461:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66461
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66462:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66462
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66463:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66463
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66464:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66464
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66465:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66465
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66466:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66466
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66496:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66496
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66495:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66495
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_10:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=10
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60981:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60981
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_109995:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=109995
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_9:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=9
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_453:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=453
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_455:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=455
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_09:
+        display_name: '9 月'
+        months: [9]
+        items:
+          hdb_128122:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128122
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128123:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128123
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128124:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128124
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49827:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49827
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_403:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=403
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6367:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6367
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6369:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6369
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_33:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=33
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25473:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25473
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47928:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47928
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47929:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47929
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47930:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47930
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47931:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47931
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47932:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47932
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47933:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47933
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47934:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47934
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47935:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47935
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47936:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47936
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47937:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47937
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47938:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47938
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47939:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47939
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47940:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47940
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47941:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47941
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47942:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47942
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47943:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47943
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47944:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47944
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66774:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66774
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6343:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6343
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6344:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6344
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6345:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6345
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6346:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6346
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6347:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6347
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6348:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6348
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6349:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6349
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6350:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6350
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6351:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6351
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6352:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6352
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6353:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6353
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6354:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6354
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6355:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6355
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6356:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6356
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6357:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6357
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6342:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6342
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47159:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47159
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_62307:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=62307
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_62314:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=62314
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_62315:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=62315
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_78791:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=78791
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_78794:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=78794
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_78795:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=78795
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_58135:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=58135
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_50927:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=50927
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_10:
+        display_name: '10 月'
+        months: [10]
+        items:
+          hdb_47928:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47928
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47929:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47929
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47930:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47930
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47931:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47931
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47932:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47932
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47933:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47933
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47934:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47934
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47935:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47935
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47936:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47936
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47937:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47937
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47938:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47938
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47939:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47939
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47940:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47940
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47941:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47941
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47942:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47942
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47943:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47943
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_47944:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=47944
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66774:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66774
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6343:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6343
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6344:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6344
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6345:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6345
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6346:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6346
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6347:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6347
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6348:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6348
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6349:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6349
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6350:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6350
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6351:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6351
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6352:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6352
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6353:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6353
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6354:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6354
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6355:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6355
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6356:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6356
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6357:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6357
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25359:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25359
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_25366:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=25366
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_35519:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=35519
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_35520:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=35520
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_53794:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=53794
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_6342:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=6342
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_58135:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=58135
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_50927:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=50927
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_50933:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=50933
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60564:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60564
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_11:
+        display_name: '11 月'
+        months: [11]
+        items:
+          hdb_2930:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2930
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2931:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2931
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2932:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2932
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_3295:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=3295
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_12811:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=12811
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_15110:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=15110
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_127358:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=127358
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_130467:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=130467
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_238:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=238
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1776:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1776
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1778:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1778
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_48988:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=48988
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_53420:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=53420
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_53424:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=53424
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_54979:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=54979
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_65396:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=65396
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_125:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=125
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_126:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=126
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_41731:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=41731
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66585:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66585
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_239:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=239
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1777:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1777
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1779:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1779
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_127:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=127
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_129:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=129
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_24563:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=24563
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_42567:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=42567
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49159:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49159
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49820:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49820
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2478:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2478
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49158:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49158
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49160:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49160
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49161:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49161
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49162:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49162
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49163:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49163
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49821:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49821
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2477:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2477
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2476:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2476
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2475:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2475
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2479:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2479
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2480:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2480
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2481:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2481
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59186:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59186
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38300:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38300
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_69170:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=69170
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_311:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=311
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_12693:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=12693
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_60575:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=60575
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59398:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59398
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59399:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59399
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_38301:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=38301
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_310:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=310
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_309:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=309
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_308:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=308
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      month_12:
+        display_name: '12 月'
+        months: [12]
+        items:
+          hdb_978:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=978
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11908:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11908
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11909:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11909
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11910:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11910
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11911:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11911
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11923:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11923
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11925:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11925
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11927:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11927
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_12034:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=12034
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_13473:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=13473
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_30879:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=30879
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_39209:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=39209
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_112407:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=112407
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128122:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128122
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128123:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128123
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128124:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128124
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_15110:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=15110
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_238:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=238
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1776:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1776
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1778:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1778
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_125:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=125
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_126:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=126
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_41731:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=41731
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_66585:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=66585
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11924:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11924
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11926:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11926
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_11928:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=11928
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_239:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=239
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1777:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1777
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_1779:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=1779
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_127:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=127
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_128:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=128
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_129:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=129
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_69036:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=69036
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_24563:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=24563
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_42567:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=42567
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49159:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49159
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49820:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49820
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2478:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2478
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49158:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49158
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49160:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49160
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49161:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49161
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49162:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49162
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49163:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49163
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_49821:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=49821
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2477:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2477
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2476:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2476
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2475:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2475
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2479:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2479
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2480:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2480
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_2481:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=2481
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59186:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59186
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_43382:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=43382
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_36289:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=36289
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59398:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59398
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+          hdb_59399:
+            price: 20.0
+            purchase_limit_daily: 1
+            purchase_limit_yearly: 3
+            item_id: hdb=59399
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"

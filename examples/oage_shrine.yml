@@ -1,0 +1,54 @@
+config_version: 1
+
+tabs:
+  seasonal_head:
+    display_name: "季節のヘッド"
+    purchase_limit_daily: 1
+    seasons:
+      winter:
+        display_name: "冬"
+        months: [12, 1, 2]
+        items:
+          "1":
+            price: 20.0
+            purchase_limit_yearly: 1
+            name: "&b冬のヘッド"
+            item_id: hdb=64386
+            lore:
+              - "&bおあげ神社で交換してもらったヘッド"
+      spring:
+        display_name: "春"
+        months: [3, 4, 5]
+        items:
+          sakura:
+            price: 20.0
+            purchase_limit_yearly: 2
+            item_id: hdb=121396
+            lore: "&bおあげ神社で交換してもらったヘッド"
+      summer:
+        display_name: "夏"
+        months: [6, 7, 8]
+        items:
+          "1":
+            price: 20.0
+            purchase_limit_yearly: 1
+            item_id: hdb=109997
+      autumn:
+        display_name: "秋"
+        months: [9, 10, 11]
+        items:
+          "1":
+            price: 20.0
+            purchase_limit_yearly: 1
+            item_id: hdb=109996
+
+  regular_head:
+    display_name: "常設のヘッド"
+    purchase_limit_daily: 2
+    items:
+      "1":
+        price: 20.0
+        purchase_limit_yearly: 3
+        item_id: hdb=58135
+        lore:
+          - "&bおあげ神社で交換してもらったヘッド"

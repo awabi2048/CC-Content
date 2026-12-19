@@ -1,15 +1,35 @@
 package jp.awabi2048.cccontent.features.npc.shop
 
-import org.bukkit.Material
 import org.bukkit.entity.Player
 import org.bukkit.inventory.ItemStack
-import org.bukkit.inventory.meta.ItemMeta
 
 data class OageShrineShopTabDefinition(
     val tabId: String,
     val purchaseLimitDaily: Int?,
     val purchaseLimitWeekly: Int?,
-    val items: List<OageShrineShopItemDefinition>
+    val items: List<OageShrineShopItemDefinition>,
+    val purchaseLimitYearly: Int? = null,
+    val displayName: String = tabId,
+    val seasons: List<OageShrineShopSeason> = emptyList(),
+    val blockedMonths: Set<Int> = emptySet(),
+    val dailyRotation: Boolean = false
+) {
+    fun activeItems(month: Int): List<OageShrineShopItemDefinition> =
+        if (hasConflict(month)) emptyList() else if (seasons.isEmpty()) items else seasons.singleOrNull { month in it.months }?.items.orEmpty()
+
+    fun hasConflict(month: Int): Boolean = month in blockedMonths || seasons.count { month in it.months } > 1
+
+    fun displayNameForMonth(month: Int): String {
+        val seasonName = if (hasConflict(month)) null else seasons.singleOrNull { month in it.months }?.displayName
+        return displayName + (seasonName?.takeIf { it.isNotBlank() }?.let { "[$it]" } ?: "")
+    }
+}
+
+data class OageShrineShopSeason(
+    val id: String,
+    val months: Set<Int>,
+    val items: List<OageShrineShopItemDefinition>,
+    val displayName: String? = null
 )
 
 data class OageShrineShopItemDefinition(
@@ -19,7 +39,10 @@ data class OageShrineShopItemDefinition(
     val purchaseLimitWeekly: Int?,
     val itemId: String,
     val displayNameOverride: String?,
-    val source: OageShrineShopItemSource
+    val source: OageShrineShopItemSource,
+    val purchaseLimitYearly: Int? = null,
+    val seasonId: String = "default",
+    val lore: List<String>? = null
 )
 
 sealed interface OageShrineShopItemSource {
